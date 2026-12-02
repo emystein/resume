@@ -47,25 +47,23 @@ I support agile software development practices and open source projects.
 ## Programming Skills
 
 ### Software Design
-* Object-Oriented Programming
-* Test-Driven Development
-* Relational and Non-relational data modelling
-* Web Services
-* Event Sourcing / CQRS
-
-### Programming Languages
-* Java, Kotlin, Scala, Python
+* **Object-Oriented Programming (OOP)**
+* **Test-Driven Development (TDD)**
+* **Relational and Non-relational data modelling**
+* **Web Services**
+* **Event Sourcing / CQRS**
 
 ### Technologies
-* AI: Claude Code, Codex
-* Distributed systems: Spring Cloud, Akka
-* Enterprise Integration: Kafka, Camel
-* Java Enterprise: Spring Framework, Hibernate/JPA
-* Data: SQL, Redis, Cassandra, MongoDB, Spark
-* Search: Solr, Elasticsearch
-* Web: Spring MVC, Next.js
-* Cloud: AWS
-* Deployment: Docker, Kubernetes
+* Programming Languages: **Java**, **Kotlin**, **Python**, **Scala**
+* AI: **Claude Code**, **Codex**
+* Distributed systems: **Akka**, **Spring Cloud**
+* Enterprise Integration: **Kafka**, **Apache Camel**
+* Java Enterprise: **Spring Framework**, **Spring Boot**, **Hibernate**, **JPA**
+* Data: **SQL**, **Redis**, **Cassandra**, **MongoDB**
+* Search: **Solr**, **Elasticsearch**
+* Web: **Spring MVC**, **Next.js**
+* Cloud: **AWS**
+* Deployment: **Docker**, **Kubernetes**
 
 ## Work Experience
 
