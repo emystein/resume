@@ -118,12 +118,7 @@ Worked closely with the CTO and CEO to ensure visibility into project progress a
 
 Conducted technical interviews of future members of the team.
 
-* Languages: Scala
-* Runtime: Akka
-* Storage: MongoDB, Elasticsearch
-* Deployment: Docker, Kubernetes
-* Continuous Integration: CircleCI
-* Monitoring: NewRelic, Grafana, Kibana
+Tech Stack: **Scala**, **Akka**, **MongoDB**, **Elasticsearch**, **Docker**, **Kubernetes**, **CircleCI**, **NewRelic**, **Grafana**, **Kibana**
 
 
 ### Developer
