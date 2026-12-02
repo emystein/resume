@@ -54,17 +54,18 @@ I support agile software development practices and open source projects.
 * Event Sourcing / CQRS
 
 ### Programming Languages
-* Java, Kotlin, Scala, Ruby, Python
+* Java, Kotlin, Scala, Python
 
 ### Technologies
+* AI: Claude Code, Codex
 * Distributed systems: Spring Cloud, Akka
-* Enterprise Integration: Camel, Kafka
+* Enterprise Integration: Kafka, Camel
 * Java Enterprise: Spring Framework, Hibernate/JPA
-* Data: SQL, Cassandra, MongoDB, Spark
+* Data: SQL, Redis, Cassandra, MongoDB, Spark
 * Search: Solr, Elasticsearch
 * Web: Spring MVC, Next.js
 * Cloud: AWS
-* Deployment: Docker
+* Deployment: Docker, Kubernetes
 
 ## Work Experience
 
@@ -74,7 +75,13 @@ I support agile software development practices and open source projects.
 
 ***June 2024 -***
 
-Backend development using Claude Code, Codex, Kotlin, Spring, GraphQL, Kafka, Kubernetes, Open Telemetry.
+I implemented and maintained Backend services for the Amplification team, which included social network integrations and insights for the fundraiser organizers.
+
+I designed a DSR pipeline and implemented a first version of it, including the redaction of customers' contact information.
+
+I maintained the URL Shortener service, which serves millions of shortened URLs at GoFundMe.
+
+Tech Stack: **Claude Code**, **Codex**, **Kotlin**, **Spring**, **GraphQL**, **Kafka**, **Python**, **Django**, **Kubernetes**, **Open Telemetry**.
 
 ### Director of Engineering
 
