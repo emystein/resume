@@ -112,11 +112,18 @@ Trained the other team members in Object-Oriented design, Test-Driven Developmen
 Migrated the Catalog sub-domain from a monolith implemented in PHP and SQL to
 Microservices implemented in Scala/Akka and following a ES/CQRS architecture.
 
+In terms of volume, in the case of the product catalog, the Microservice handled a catalog of around 20M products.
+
+Worked closely with the CTO and CEO to ensure visibility into project progress and align on the roadmap.
+
+Conducted technical interviews of future members of the team.
+
+* Languages: Scala
+* Runtime: Akka
+* Storage: MongoDB, Elasticsearch
 * Deployment: Docker, Kubernetes
 * Continuous Integration: CircleCI
 * Monitoring: NewRelic, Grafana, Kibana
-
-Conducted technical interviews of future members of the team.
 
 
 ### Developer
